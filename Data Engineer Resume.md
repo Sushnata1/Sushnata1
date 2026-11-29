@@ -39,7 +39,7 @@
 ### Post-Graduation :
 - University : University of Calcutta , Kolkata
 - Course : Master of  Computer Applications
-- Percentage : ![77.37](https://progress-bar.xyz/77/)
+- Percentage : 77
 - Year of Passing : 2021
 
 ### Graduation :
@@ -47,7 +47,7 @@
 - University ( Board ) : North Bengal University, Darjeeling
 - Honours : Computer Science
 - Other Subjects : Physics, Mathematics
-- Percentage ( In Honours ) : ![67.75](https://progress-bar.xyz/68/) 
+- Percentage ( In Honours ) : 68
 - Year of Passing : 2018
 
 ## Computer proficiency

@@ -25,7 +25,7 @@
   "customMessageOnAutoBackup": false,
   "autoBackupAfterFileChange": false,
   "treeStructure": false,
-  "gitServerPasswordSecret": "github",
+  "gitServerPasswordSecret": "obsidian-git-password",
   "refreshSourceControl": true,
   "basePath": "",
   "differentIntervalCommitAndPush": false,
