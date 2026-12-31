@@ -36,19 +36,9 @@
 
 ## Academic Qualification
 
-### Post-Graduation :
+## Post-Graduation :
 - University : University of Calcutta , Kolkata
 - Course : Master of  Computer Applications
-- Percentage : 77
-- Year of Passing : 2021
-
-### Graduation :
-- College : North Bengal St. Xavier’s College, Rajganj, Jalpaiguri
-- University ( Board ) : North Bengal University, Darjeeling
-- Honours : Computer Science
-- Other Subjects : Physics, Mathematics
-- Percentage ( In Honours ) : 68
-- Year of Passing : 2018
 
 ## Computer proficiency
 - Operating Systems: Windows, Linux Mint
@@ -68,32 +58,16 @@
 - Description : an android app to predict heart disease based on certain parameters using machine learning
 - Link : https://github.com/Sushnata1/Heart_Disease_Prediction
 
-## Extra-curricular activities
-- Painting 
-    - Institute : Maya Chitram Art Institute, Cooch Behar
-- Guitar 
-    - Institute : Inspiration, Cooch Behar
-
 ## Personal Details
 Name: Sushnata Sarkar
-
-Date of Birth: December 12 , 1995
-
-- Mother’s name: Rekha Sarkar
-- Father’s name: Subhash Sarkar
+Date of Birth: December 12
 
 ### Contact
 - Mobile : 7584997812
 - Email : coolsushnata@gmail.com
 - Linkedin : https://www.linkedin.com/in/sushnata-sarkar-5a9752170/
-- Github : https://github.com/Sushnata1		
-
-### Address	
-- Present :
-    >'Omkar Abasan',
-    > 15, Baruipara lane,
-    > Baranagar,
-    > Kolkata-700035	
+- Github : https://github.com/Sushnata1
+- Address : Baranagar,  Kolkata-700035	
 
 ### Language Proficiency 
 - Fluent in English, Bengali
